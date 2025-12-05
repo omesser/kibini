@@ -14,7 +14,7 @@ require (
 	github.com/mgutz/ansi v0.0.0-20170206155736-9520e82c474b
 	github.com/nuclio/errors v0.0.2
 	github.com/nuclio/logger v0.0.1
-	github.com/sirupsen/logrus v1.5.0
+	github.com/sirupsen/logrus v1.8.3
 	golang.org/x/tools v0.0.0-20200325010219-a49f79bcc224
 	gopkg.in/alecthomas/kingpin.v2 v2.2.6
 	gopkg.in/check.v1 v1.0.0-20180628173108-788fd7840127 // indirect
